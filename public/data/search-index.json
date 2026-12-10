@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T07:36:55.670Z",
+  "generatedAt": "2026-12-10T07:39:24.170Z",
   "source": "https://poorlydrawnlines.com/archive/",
-  "totalArchiveComics": 1676,
-  "totalIndexedComics": 1676,
+  "totalArchiveComics": 1677,
+  "totalIndexedComics": 1677,
   "fields": [
     "titleText",
     "comicText",
@@ -20119,6 +20119,18 @@
       "thumbnail": "thumbs/on-the-road.webp",
       "titleText": "On the Road",
       "comicText": "I'VE BEEN ON\n\nTHE ROAD FOR\n\nSO LONG.\n\nee\n\nLAY\n\nI MISS ALL\n\nBIRD\n\nW4\n\nMY PALS.\n\n(\\P\n\nFy\n\n>\n\nAS\n\nx7\n\n(\\\n\nAND OF\n\nCOURSE SMAIL.\n\nARE YOU\n\nSAYING\n\n\"SMAIL?\"\n\nhe\n\nWN\n\n@)\n\na?\n\n+\n\nWHAT ARE\n\nYOU DOING\n\nHERE, SMAIL?\n\nPOORLY DRAUN LINES",
+      "metadataText": ""
+    },
+    {
+      "id": "something-crazy",
+      "slug": "something-crazy",
+      "url": "https://poorlydrawnlines.com/comic/something-crazy/",
+      "title": "Something Crazy",
+      "date": "2026-12-09",
+      "dateLabel": "Dec 9, 2026",
+      "thumbnail": "thumbs/something-crazy.webp",
+      "titleText": "Something Crazy",
+      "comicText": "HI, MOUSE. HERE'S\n\nA THOUSAND\n\nDOLLARS.\n\nCAREFUL, MOUSE.\n\nCOULD BE SOMETHING\n\n\\4\n\nCRAZY IN THERE.\n\naa,\n\n]< /\n\na\n\nBUT HOW CAN\n\nTHERE BE TWO\n\nOF ME?\n\nBriel\n\n— =\n\nHK\n\nCe, 4 i)\n\nPOORLY DRAUN LINES",
       "metadataText": ""
     }
   ]
